@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    display: flex;
+    font-family: Ariel, sans-serif;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    height: 100vh;
+    animation: fundoAnimado 10s infinite alternate;
+}
+
+@keyframes fundoAnimado {
+   0% { background-color: #3498db; }
+   25% { background-color: #9b59b6; }
+   50% { background-color: #2ecc71; }
+   75% { background-color: #f1c40f; }
+   100% { background-color: #e74c3c; }
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 2);
+    transition: transform 0.4s, background 0.4s;
+    cursor: pointer;
+
+}
+
+.card:hover {
+    transform: scale(1.1);
+    background: #f1f1f1;
+}
+
+.descricao {
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+
+.card:hover .descricao {
+    opacity: 1;
+}
+
+.btn { 
+    margin-top: 40px;
+    padding: 15px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #e74c3c;
+    color: white;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn:active {
+    transform: scalex(2.5);
+    background-color: #c0392b
+} 
+
+.titulo {
+    font-size: 50px;
+}
+
+.titulo:hover {
+    animation: tituloAnimado 10s infinite alternate;
+}
+
+@keyframes tituloAnimado {
+    0% { color: green}
+}
